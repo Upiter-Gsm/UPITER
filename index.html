@@ -820,10 +820,11 @@ document.getElementById('mdl').addEventListener('touchmove',  e=>{ if(e.touches[
 /* ── FETCH DATA ──────────────────────────────────────── */
 async function loadData() {
   try {
+    const ts = Date.now();
     const [r1,r2,r3] = await Promise.allSettled([
-      fetch('./text/price.txt'),
-      fetch('./text/price2.txt'),
-      fetch('./text/info.txt'),
+      fetch('./text/price.txt?v=' + ts),
+      fetch('./text/price2.txt?v=' + ts),
+      fetch('./text/info.txt?v=' + ts),
     ]);
     if (r1.status==='fulfilled' && r1.value.ok) renderPrint(parsePrint(await r1.value.text()));
     if (r2.status==='fulfilled' && r2.value.ok) renderSrv(parseSrv(await r2.value.text()));
