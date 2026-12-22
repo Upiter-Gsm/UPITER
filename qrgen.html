@@ -440,7 +440,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
   /* ── Описание типов ── */
   var TYPES = [
     { id: 'url', name: 'Ссылка', ic: 't-url', title: 'Ссылка на сайт', desc: 'Откроет страницу в браузере. Подойдёт для сайта, меню, анкеты, любой ссылки.',
-      fields: [{ id: 'url', label: 'Адрес сайта', ph: 'upiter.kz', mode: 'url', hint: 'Начало «https://» мы добавим сами.' }],
+      fields: [{ id: 'url', label: 'Адрес сайта', ph: 'upiter-gsm.github.io/UPITER', mode: 'url', hint: 'Начало «https://» мы добавим сами.' }],
       build: function (v) {
         var raw = v.url.trim();
         if (!raw) return {};
@@ -466,7 +466,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
         return phoneOk(d) ? { text: 'tel:+' + d } : { error: PHONE_ERR, field: 'phone' };
       } },
     { id: 'email', name: 'Почта', ic: 't-email', title: 'Письмо на почту', desc: 'Откроет почтовое приложение с готовым адресом, темой и текстом.',
-      fields: [{ id: 'to', label: 'Адрес почты', ph: 'name@mail.ru', mode: 'email' },
+      fields: [{ id: 'to', label: 'Адрес почты', ph: 'tidesluck@icloud.com', mode: 'email' },
                { id: 'subj', label: 'Тема письма (необязательно)', ph: 'Заказ с сайта' },
                { id: 'body', label: 'Текст письма (необязательно)', ph: 'Здравствуйте!', area: true }],
       build: function (v) {
@@ -479,7 +479,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
         return { text: 'mailto:' + to + (p.length ? '?' + p.join('&') : '') };
       } },
     { id: 'wifi', name: 'Wi-Fi', ic: 't-wifi', title: 'Подключение к Wi-Fi', desc: 'Гости наведут камеру и подключатся без ввода пароля. Работает на iPhone и Android.',
-      fields: [{ id: 'ssid', label: 'Название сети', ph: 'Upiter-Guest' },
+      fields: [{ id: 'ssid', label: 'Название сети', ph: 'UpiterGSM' },
                { id: 'sec', label: 'Защита сети', sel: [['WPA', 'Обычная (WPA/WPA2/WPA3)'], ['WEP', 'Старая (WEP)'], ['nopass', 'Без пароля']], half: true },
                { id: 'hidden', label: 'Сеть скрыта', check: true, half: true },
                { id: 'pass', label: 'Пароль', ph: 'Пароль от сети', hint: 'Регистр важен: большие и маленькие буквы считаются разными.' }],
