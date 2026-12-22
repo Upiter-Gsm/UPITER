@@ -492,10 +492,10 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
         return { text: t, note: !open && v.sec === 'WPA' && v.pass.length < 8 ? 'Пароль WPA бывает от 8 знаков. Если у вас короче, проверьте его.' : '' };
       } },
     { id: 'vcard', name: 'Визитка', ic: 't-vcard', title: 'Электронная визитка', desc: 'Телефон предложит сохранить контакт в записную книжку: имя, номер, почту и адрес.',
-      fields: [{ id: 'first', label: 'Имя', ph: 'Айгерим', half: true }, { id: 'last', label: 'Фамилия', ph: 'Сериккызы', half: true },
-               { id: 'phone', label: 'Телефон', ph: '+7 777 237 43 43', mode: 'tel', half: true }, { id: 'email', label: 'Почта', ph: 'name@mail.ru', mode: 'email', half: true },
+      fields: [{ id: 'first', label: 'Имя', ph: 'Никита', half: true }, { id: 'last', label: 'Фамилия', ph: 'Барков', half: true },
+               { id: 'phone', label: 'Телефон', ph: '+7 777 237 43 43', mode: 'tel', half: true }, { id: 'email', label: 'Почта', ph: 'tidesluck@icloud.com', mode: 'email', half: true },
                { id: 'org', label: 'Компания', ph: 'Фотосалон Юпитер', half: true }, { id: 'role', label: 'Должность', ph: 'Фотограф', half: true },
-               { id: 'site', label: 'Сайт', ph: 'upiter.kz', mode: 'url' }, { id: 'addr', label: 'Адрес', ph: 'г. Костанай, ул. Толстого, 62' }],
+               { id: 'site', label: 'Сайт', ph: 'upiter-gsm.github.io/UPITER', mode: 'url' }, { id: 'addr', label: 'Адрес', ph: 'г. Костанай, ул. Толстого, 62' }],
       build: function (v) {
         if (!v.first.trim() && !v.last.trim() && !v.phone.trim() && !v.email.trim() && !v.org.trim()) return {};
         if (!v.first.trim() && !v.last.trim() && !v.org.trim()) return { error: 'Впишите имя, фамилию или компанию.', field: 'first' };
