@@ -1,0 +1,50 @@
+{
+  "name": "Фотосалон «Юпитер»",
+  "short_name": "Юпитер",
+  "description": "Фотосалон в Костанае: фото на документы, печать фотографий и бесплатные онлайн-инструменты",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f4f7",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Конструктор резюме",
+      "url": "resume.html"
+    },
+    {
+      "name": "Конвертер файлов",
+      "url": "converter.html"
+    },
+    {
+      "name": "QR-коды",
+      "url": "qrgen.html"
+    },
+    {
+      "name": "Улучшение фото",
+      "url": "enhance.html"
+    }
+  ]
+}

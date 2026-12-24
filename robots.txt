@@ -1,0 +1,5 @@
+# Сайт открыт для всех поисковых систем
+User-agent: *
+Allow: /
+
+Sitemap: https://upiter-gsm.github.io/UPITER/sitemap.xml
